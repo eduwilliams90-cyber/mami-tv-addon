@@ -1,0 +1,83 @@
+{
+  "metas": [
+    {
+      "id": "tt0412142",
+      "type": "series",
+      "name": "House",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004–2012",
+      "genres": [
+        "Drama",
+        "Medicina"
+      ],
+      "description": "Un médico brillante y poco convencional resuelve casos clínicos complejos."
+    },
+    {
+      "id": "tt1442462",
+      "type": "series",
+      "name": "The Good Wife",
+      "poster": "https://images.metahub.space/poster/medium/tt1442462/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009–2016",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "description": "Una abogada reconstruye su carrera mientras enfrenta casos y dilemas personales."
+    },
+    {
+      "id": "tt0312172",
+      "type": "series",
+      "name": "Monk",
+      "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002–2009",
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Misterio"
+      ],
+      "description": "Un detective brillante resuelve crímenes con métodos poco habituales."
+    },
+    {
+      "id": "tt1219024",
+      "type": "series",
+      "name": "Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009–2016",
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Comedia"
+      ],
+      "description": "Un escritor de misterio acompaña a una detective en investigaciones policiales."
+    },
+    {
+      "id": "tt6470478",
+      "type": "series",
+      "name": "The Good Doctor",
+      "poster": "https://images.metahub.space/poster/medium/tt6470478/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017–2024",
+      "genres": [
+        "Drama",
+        "Medicina"
+      ],
+      "description": "Un joven cirujano se incorpora a un hospital y demuestra su talento médico."
+    },
+    {
+      "id": "tt1489428",
+      "type": "series",
+      "name": "Downton Abbey",
+      "poster": "https://images.metahub.space/poster/medium/tt1489428/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010–2015",
+      "genres": [
+        "Drama"
+      ],
+      "description": "La vida de una familia aristocrática y su personal en la Inglaterra del siglo XX."
+    }
+  ]
+}
