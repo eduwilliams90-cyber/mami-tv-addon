@@ -36,8 +36,9 @@ async function getCatalog(path) {
   return response.json();
 }
 async function getCinemetaPage(type, genre, skip) {
-  const extra = genre ? `genre=${encodeURIComponent(genre)}&skip=${skip}` : `skip=${skip}`;
-  const url = `${CINEMETA}/catalog/${type}/top/${extra}.json`;
+  const params = new URLSearchParams({ skip: String(skip) });
+  if (genre) params.set("genre", genre);
+  const url = `${CINEMETA}/catalog/${type}/top.json?${params.toString()}`;
   const response = await fetch(url, { cf: { cacheTtl: 3600, cacheEverything: true } });
   if (!response.ok) throw new Error(`Cinemeta respondió ${response.status}`);
   const data = await response.json();
