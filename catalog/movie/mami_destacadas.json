@@ -7,7 +7,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
       "posterShape": "poster",
       "releaseInfo": "1994",
-      "genres": ["Drama"],
+      "genres": [
+        "Drama"
+      ],
       "imdbRating": "9.3",
       "description": "Un banquero condenado a cadena perpetua encuentra esperanza y amistad durante sus años en prisión."
     },
@@ -18,7 +20,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
       "posterShape": "poster",
       "releaseInfo": "1972",
-      "genres": ["Drama", "Crimen"],
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
       "imdbRating": "9.2",
       "description": "La historia de la familia Corleone y la transformación de Michael en el nuevo líder de la organización."
     },
@@ -29,9 +34,316 @@
       "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
       "posterShape": "poster",
       "releaseInfo": "1994",
-      "genres": ["Drama", "Romance"],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
       "imdbRating": "8.8",
       "description": "Un hombre de gran corazón atraviesa momentos decisivos de la historia estadounidense mientras busca el amor."
+    },
+    {
+      "id": "tt2361509",
+      "type": "movie",
+      "name": "Pasante de moda",
+      "poster": "https://images.metahub.space/poster/medium/tt2361509/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "description": "Un viudo jubilado se convierte en becario de una emprendedora y aporta experiencia, amistad y equilibrio.",
+      "imdbRating": 7.1
+    },
+    {
+      "id": "tt4846340",
+      "type": "movie",
+      "name": "Talentos ocultos",
+      "poster": "https://images.metahub.space/poster/medium/tt4846340/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "description": "Tres matemáticas afroamericanas contribuyen decisivamente al programa espacial de Estados Unidos.",
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt0362227",
+      "type": "movie",
+      "name": "La terminal",
+      "poster": "https://images.metahub.space/poster/medium/tt0362227/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Un viajero queda atrapado en un aeropuerto y encuentra amistad mientras espera resolver su situación.",
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt1135503",
+      "type": "movie",
+      "name": "Julie y Julia",
+      "poster": "https://images.metahub.space/poster/medium/tt1135503/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Biografía"
+      ],
+      "description": "Dos mujeres de distintas épocas encuentran inspiración y propósito a través de la cocina.",
+      "imdbRating": 7
+    },
+    {
+      "id": "tt0268978",
+      "type": "movie",
+      "name": "Una mente brillante",
+      "poster": "https://images.metahub.space/poster/medium/tt0268978/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "genres": [
+        "Drama",
+        "Biografía"
+      ],
+      "description": "La vida de un matemático extraordinario que enfrenta desafíos personales mientras desarrolla su carrera.",
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt2084970",
+      "type": "movie",
+      "name": "El código Enigma",
+      "poster": "https://images.metahub.space/poster/medium/tt2084970/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Suspenso"
+      ],
+      "description": "Un equipo de especialistas trabaja para descifrar un código decisivo durante la Segunda Guerra Mundial.",
+      "imdbRating": 8
+    },
+    {
+      "id": "tt1454029",
+      "type": "movie",
+      "name": "Historias cruzadas",
+      "poster": "https://images.metahub.space/poster/medium/tt1454029/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Una joven escritora recoge los testimonios de empleadas domésticas y transforma su comunidad.",
+      "imdbRating": 8.1
+    },
+    {
+      "id": "tt3281548",
+      "type": "movie",
+      "name": "Mujercitas",
+      "poster": "https://images.metahub.space/poster/medium/tt3281548/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Cuatro hermanas buscan su propio camino entre los afectos, las aspiraciones y los cambios de su época.",
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt0414387",
+      "type": "movie",
+      "name": "Orgullo y prejuicio",
+      "poster": "https://images.metahub.space/poster/medium/tt0414387/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Elizabeth Bennet y el señor Darcy descubren que sus primeras impresiones pueden estar equivocadas.",
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt0458352",
+      "type": "movie",
+      "name": "El diablo viste a la moda",
+      "poster": "https://images.metahub.space/poster/medium/tt0458352/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "description": "Una joven asistente descubre las exigencias y contradicciones del mundo de la moda.",
+      "imdbRating": 6.9
+    },
+    {
+      "id": "tt0892791",
+      "type": "movie",
+      "name": "Monstruos contra Aliens",
+      "poster": "https://images.metahub.space/poster/medium/tt0892791/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "description": "Un grupo de criaturas extraordinarias se une para proteger la Tierra.",
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt0266543",
+      "type": "movie",
+      "name": "Buscando a Nemo",
+      "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Familia"
+      ],
+      "description": "Un pez payaso cruza el océano para encontrar a su hijo perdido.",
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt0114709",
+      "type": "movie",
+      "name": "Toy Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0114709/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Familia"
+      ],
+      "description": "Un vaquero de juguete debe adaptarse cuando llega un nuevo juguete a la habitación.",
+      "imdbRating": 8.3
+    },
+    {
+      "id": "tt0107048",
+      "type": "movie",
+      "name": "Hechizo del tiempo",
+      "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Fantasía"
+      ],
+      "description": "Un meteorólogo revive una y otra vez el mismo día y aprende a cambiar su manera de vivir.",
+      "imdbRating": 8
+    },
+    {
+      "id": "tt0107614",
+      "type": "movie",
+      "name": "Papá por siempre",
+      "poster": "https://images.metahub.space/poster/medium/tt0107614/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Familia"
+      ],
+      "description": "Un padre ingenioso busca mantenerse cerca de sus hijos después de una separación.",
+      "imdbRating": 7.1
+    },
+    {
+      "id": "tt0104952",
+      "type": "movie",
+      "name": "Mi primo Vinny",
+      "poster": "https://images.metahub.space/poster/medium/tt0104952/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "description": "Un abogado novato viaja al sur de Estados Unidos para defender a dos jóvenes acusados por error.",
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Entre navajas y secretos",
+      "poster": "https://images.metahub.space/poster/medium/tt8946378/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "genres": [
+        "Misterio",
+        "Comedia",
+        "Crimen"
+      ],
+      "description": "Un detective investiga la muerte de un novelista rodeado de una familia llena de secretos.",
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt8760708",
+      "type": "movie",
+      "name": "Enola Holmes",
+      "poster": "https://images.metahub.space/poster/medium/tt8760708/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "genres": [
+        "Aventura",
+        "Misterio"
+      ],
+      "description": "La hermana menor de Sherlock Holmes emprende una investigación por su cuenta.",
+      "imdbRating": 6.6
+    },
+    {
+      "id": "tt0988045",
+      "type": "movie",
+      "name": "Sherlock Holmes",
+      "poster": "https://images.metahub.space/poster/medium/tt0988045/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "genres": [
+        "Aventura",
+        "Misterio",
+        "Acción"
+      ],
+      "description": "Sherlock Holmes y Watson investigan una conspiración que amenaza Londres.",
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt0120338",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Historia"
+      ],
+      "description": "Una historia de amor se desarrolla durante el viaje inaugural del famoso transatlántico.",
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt0119217",
+      "type": "movie",
+      "name": "En busca del destino",
+      "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Un joven con talento extraordinario encuentra orientación y amistad para decidir su futuro.",
+      "imdbRating": 8.3
     }
   ]
 }
