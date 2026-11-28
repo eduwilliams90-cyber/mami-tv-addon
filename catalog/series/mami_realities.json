@@ -1,0 +1,69 @@
+{
+  "metas": [
+    {
+      "id": "tt1694423",
+      "type": "series",
+      "name": "MasterChef",
+      "poster": "https://images.metahub.space/poster/medium/tt1694423/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010–",
+      "genres": [
+        "Reality",
+        "Cocina"
+      ],
+      "description": "Cocineros aficionados compiten en retos culinarios y pruebas de eliminación."
+    },
+    {
+      "id": "tt1877368",
+      "type": "series",
+      "name": "The Great British Bake Off",
+      "poster": "https://images.metahub.space/poster/medium/tt1877368/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010–",
+      "genres": [
+        "Reality",
+        "Cocina"
+      ],
+      "description": "Concursantes aficionados preparan panes, pasteles y postres en desafíos amistosos."
+    },
+    {
+      "id": "tt7259746",
+      "type": "series",
+      "name": "Queer Eye",
+      "poster": "https://images.metahub.space/poster/medium/tt7259746/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018–",
+      "genres": [
+        "Reality",
+        "Estilo de vida"
+      ],
+      "description": "Un equipo de expertos ayuda a personas a renovar distintos aspectos de su vida."
+    },
+    {
+      "id": "tt0285335",
+      "type": "series",
+      "name": "The Amazing Race",
+      "poster": "https://images.metahub.space/poster/medium/tt0285335/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001–",
+      "genres": [
+        "Reality",
+        "Viajes"
+      ],
+      "description": "Equipos recorren el mundo y compiten en desafíos culturales y físicos."
+    },
+    {
+      "id": "tt0364779",
+      "type": "series",
+      "name": "Project Runway",
+      "poster": "https://images.metahub.space/poster/medium/tt0364779/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004–",
+      "genres": [
+        "Reality",
+        "Diseño"
+      ],
+      "description": "Diseñadores de moda crean prendas originales bajo retos y límites de tiempo."
+    }
+  ]
+}
