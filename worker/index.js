@@ -43,6 +43,15 @@ async function getCinemetaPage(type, genre, skip) {
   const data = await response.json();
   return Array.isArray(data.metas) ? data.metas : [];
 }
+function dailyOrder(items) {
+  const day = new Date().toISOString().slice(0, 10);
+  const hash = value => {
+    let h = 2166136261;
+    for (let i = 0; i < value.length; i++) h = Math.imul(h ^ value.charCodeAt(i), 16777619);
+    return h >>> 0;
+  };
+  return [...items].sort((a, b) => hash(day + a.id) - hash(day + b.id));
+}
 function normalize(meta, type) {
   if (!meta || !meta.id || !meta.name) return null;
   return {
@@ -69,7 +78,7 @@ async function buildCatalog(entry) {
     combined.push(meta);
   }
   // Keep the curated seed first for inclusion, then randomize the complete shelf.
-  return shuffle(combined).slice(0, entry.target);
+  return dailyOrder(combined).slice(0, entry.target);
 }
 export default {
   async fetch(request) {
