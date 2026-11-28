@@ -1,0 +1,20 @@
+{
+  "id": "com.mamitv.catalog",
+  "version": "1.0.0",
+  "name": "Mami TV",
+  "description": "El cine y las series seleccionados para mamá.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "mami_destacadas",
+      "name": "Mami TV: Destacadas"
+    }
+  ]
+}
