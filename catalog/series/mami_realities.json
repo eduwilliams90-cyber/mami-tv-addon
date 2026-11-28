@@ -64,6 +64,138 @@
         "Diseño"
       ],
       "description": "Diseñadores de moda crean prendas originales bajo retos y límites de tiempo."
+    },
+    {
+      "id": "tt0765425",
+      "type": "series",
+      "name": "Top Chef",
+      "poster": "https://images.metahub.space/poster/medium/tt0765425/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006–",
+      "genres": [
+        "Reality",
+        "Cocina"
+      ],
+      "description": "Chefs profesionales compiten en desafíos culinarios y presentan creaciones ante un jurado."
+    },
+    {
+      "id": "tt0239195",
+      "type": "series",
+      "name": "Survivor",
+      "poster": "https://images.metahub.space/poster/medium/tt0239195/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000–",
+      "genres": [
+        "Reality",
+        "Aventura"
+      ],
+      "description": "Concursantes forman alianzas y superan pruebas en una competencia de supervivencia."
+    },
+    {
+      "id": "tt0319931",
+      "type": "series",
+      "name": "American Idol",
+      "poster": "https://images.metahub.space/poster/medium/tt0319931/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002–",
+      "genres": [
+        "Reality",
+        "Música"
+      ],
+      "description": "Cantantes aficionados compiten por avanzar en una competencia musical."
+    },
+    {
+      "id": "tt0463398",
+      "type": "series",
+      "name": "Dancing with the Stars",
+      "poster": "https://images.metahub.space/poster/medium/tt0463398/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005–",
+      "genres": [
+        "Reality",
+        "Baile"
+      ],
+      "description": "Celebridades aprenden bailes de salón junto a bailarines profesionales."
+    },
+    {
+      "id": "tt1442553",
+      "type": "series",
+      "name": "Shark Tank",
+      "poster": "https://images.metahub.space/poster/medium/tt1442553/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009–",
+      "genres": [
+        "Reality",
+        "Negocios"
+      ],
+      "description": "Emprendedores presentan sus proyectos ante inversionistas que evalúan cada propuesta."
+    },
+    {
+      "id": "tt0108723",
+      "type": "series",
+      "name": "Antiques Roadshow",
+      "poster": "https://images.metahub.space/poster/medium/tt0108723/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997–",
+      "genres": [
+        "Reality",
+        "Coleccionismo"
+      ],
+      "description": "Expertos valoran objetos antiguos y descubren las historias que guardan."
+    },
+    {
+      "id": "tt8255734",
+      "type": "series",
+      "name": "Nailed It!",
+      "poster": "https://images.metahub.space/poster/medium/tt8255734/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018–",
+      "genres": [
+        "Reality",
+        "Cocina",
+        "Comedia"
+      ],
+      "description": "Aficionados a la repostería intentan recrear elaborados postres en una competencia divertida."
+    },
+    {
+      "id": "tt0970109",
+      "type": "series",
+      "name": "Grand Designs",
+      "poster": "https://images.metahub.space/poster/medium/tt0970109/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999–",
+      "genres": [
+        "Reality",
+        "Diseño",
+        "Hogar"
+      ],
+      "description": "Personas construyen o transforman viviendas con proyectos arquitectónicos singulares."
+    },
+    {
+      "id": "tt8674080",
+      "type": "series",
+      "name": "Making It",
+      "poster": "https://images.metahub.space/poster/medium/tt8674080/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018–2020",
+      "genres": [
+        "Reality",
+        "Manualidades"
+      ],
+      "description": "Creadores compiten con proyectos originales de manualidades y diseño."
+    },
+    {
+      "id": "tt1839337",
+      "type": "series",
+      "name": "The Voice",
+      "poster": "https://images.metahub.space/poster/medium/tt1839337/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011–",
+      "genres": [
+        "Reality",
+        "Música"
+      ],
+      "description": "Cantantes buscan destacar ante coaches y el público en una competencia vocal."
     }
   ]
 }
