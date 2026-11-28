@@ -1,8 +1,9 @@
 {
   "id": "com.mamitv.catalog",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Mami TV",
-  "description": "El cine y las series seleccionados para mamá.",
+  "description": "Películas, series y realities seleccionados para mamá.",
+  "logo": "https://eduwilliams90-cyber.github.io/mami-tv-addon/assets/mami-tv-logo.svg",
   "resources": [
     "catalog"
   ],
@@ -14,7 +15,21 @@
     {
       "type": "movie",
       "id": "mami_destacadas",
-      "name": "Mami TV: Destacadas"
+      "name": "Mami TV · Películas"
+    },
+    {
+      "type": "series",
+      "id": "mami_series",
+      "name": "Mami TV · Series"
+    },
+    {
+      "type": "series",
+      "id": "mami_realities",
+      "name": "Mami TV · Realities"
     }
-  ]
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "configurationRequired": false
+  }
 }
