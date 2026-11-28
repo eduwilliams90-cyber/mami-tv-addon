@@ -1,0 +1,44 @@
+{
+  "languagePriority": [
+    "Latino",
+    "Español de España",
+    "Inglés"
+  ],
+  "editorialMode": "mixto",
+  "automation": "supervisada",
+  "approvalRequired": true,
+  "priorities": [
+    "Crimen",
+    "Misterio",
+    "Medicina",
+    "Comedia"
+  ],
+  "contentGuidance": {
+    "violence": "moderada",
+    "gore": false,
+    "easyToFollow": true
+  },
+  "catalogGoals": {
+    "movies": true,
+    "series": true,
+    "realities": true,
+    "targetLists": 100,
+    "targetTitlesPerList": 100
+  },
+  "metadata": {
+    "preferredLanguage": "es-MX",
+    "posterFallback": "https://images.metahub.space/poster/medium/{imdb_id}/img"
+  },
+  "shuffle": {
+    "catalogs": true,
+    "metas": true,
+    "perRequest": true
+  },
+  "safety": {
+    "preserveApprovedItems": true,
+    "deduplicateBy": [
+      "imdb_id"
+    ],
+    "keepHistory": true
+  }
+}
