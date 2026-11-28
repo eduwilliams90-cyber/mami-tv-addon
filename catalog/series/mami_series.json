@@ -78,6 +78,213 @@
         "Drama"
       ],
       "description": "La vida de una familia aristocrática y su personal en la Inglaterra del siglo XX."
+    },
+    {
+      "id": "tt0460627",
+      "type": "series",
+      "name": "Bones",
+      "poster": "https://images.metahub.space/poster/medium/tt0460627/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005–2017",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "description": "Una antropóloga forense y un agente del FBI resuelven casos a partir de restos humanos."
+    },
+    {
+      "id": "tt2191671",
+      "type": "series",
+      "name": "Elementary",
+      "poster": "https://images.metahub.space/poster/medium/tt2191671/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012–2019",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "description": "Una versión contemporánea de Sherlock Holmes investiga casos en Nueva York junto a Joan Watson."
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "El mentalista",
+      "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008–2015",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "description": "Un consultor con extraordinaria capacidad de observación ayuda a resolver investigaciones criminales."
+    },
+    {
+      "id": "tt1595859",
+      "type": "series",
+      "name": "Blue Bloods",
+      "poster": "https://images.metahub.space/poster/medium/tt1595859/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010–2024",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "description": "Varias generaciones de una familia de policías afrontan casos y dilemas profesionales."
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003–",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "description": "Un equipo especial investiga delitos relacionados con la Marina estadounidense."
+    },
+    {
+      "id": "tt0247082",
+      "type": "series",
+      "name": "CSI: Las Vegas",
+      "poster": "https://images.metahub.space/poster/medium/tt0247082/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000–2015",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "description": "Un equipo forense utiliza la ciencia para resolver investigaciones criminales."
+    },
+    {
+      "id": "tt0108757",
+      "type": "series",
+      "name": "ER: Sala de urgencias",
+      "poster": "https://images.metahub.space/poster/medium/tt0108757/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994–2009",
+      "genres": [
+        "Drama",
+        "Medicina"
+      ],
+      "description": "Médicos y enfermeras atienden emergencias mientras enfrentan los retos de la vida hospitalaria."
+    },
+    {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Anatomía de Grey",
+      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005–",
+      "genres": [
+        "Drama",
+        "Medicina",
+        "Romance"
+      ],
+      "description": "La vida profesional y personal de un grupo de médicos en un hospital de Seattle."
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018–",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "description": "Un hombre que cambia de vida comienza una nueva carrera como policía en Los Ángeles."
+    },
+    {
+      "id": "tt1091909",
+      "type": "series",
+      "name": "Los misterios de Murdoch",
+      "poster": "https://images.metahub.space/poster/medium/tt1091909/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008–",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "description": "Un detective utiliza métodos científicos para resolver crímenes en la Toronto de finales del siglo XIX."
+    },
+    {
+      "id": "tt1988389",
+      "type": "series",
+      "name": "Miss Fisher's Murder Mysteries",
+      "poster": "https://images.metahub.space/poster/medium/tt1988389/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012–2015",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "description": "Una detective elegante e independiente resuelve misterios en la Melbourne de los años veinte."
+    },
+    {
+      "id": "tt1983079",
+      "type": "series",
+      "name": "Llama a la comadrona",
+      "poster": "https://images.metahub.space/poster/medium/tt1983079/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012–",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Medicina"
+      ],
+      "description": "Parteras y enfermeras atienden a familias de un barrio londinense en distintas décadas."
+    },
+    {
+      "id": "tt5555260",
+      "type": "series",
+      "name": "This Is Us",
+      "poster": "https://images.metahub.space/poster/medium/tt5555260/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016–2022",
+      "genres": [
+        "Drama",
+        "Familia",
+        "Romance"
+      ],
+      "description": "La historia de una familia se cuenta a través de distintas épocas y generaciones."
+    },
+    {
+      "id": "tt0238784",
+      "type": "series",
+      "name": "Las chicas Gilmore",
+      "poster": "https://images.metahub.space/poster/medium/tt0238784/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000–2007",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Familia"
+      ],
+      "description": "Una madre y su hija comparten una relación cercana, conversaciones rápidas y nuevos comienzos."
+    },
+    {
+      "id": "tt4786824",
+      "type": "series",
+      "name": "The Crown",
+      "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016–2023",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "description": "Un drama histórico sobre el reinado de Isabel II y los acontecimientos que rodearon a la familia real."
     }
   ]
 }
