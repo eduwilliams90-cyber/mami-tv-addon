@@ -3,17 +3,35 @@
     {
       "id": "tt0111161",
       "type": "movie",
-      "name": "Cadena perpetua"
+      "name": "Cadena perpetua",
+      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "genres": ["Drama"],
+      "imdbRating": "9.3",
+      "description": "Un banquero condenado a cadena perpetua encuentra esperanza y amistad durante sus años en prisión."
     },
     {
       "id": "tt0068646",
       "type": "movie",
-      "name": "El padrino"
+      "name": "El padrino",
+      "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972",
+      "genres": ["Drama", "Crimen"],
+      "imdbRating": "9.2",
+      "description": "La historia de la familia Corleone y la transformación de Michael en el nuevo líder de la organización."
     },
     {
       "id": "tt0109830",
       "type": "movie",
-      "name": "Forrest Gump"
+      "name": "Forrest Gump",
+      "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "genres": ["Drama", "Romance"],
+      "imdbRating": "8.8",
+      "description": "Un hombre de gran corazón atraviesa momentos decisivos de la historia estadounidense mientras busca el amor."
     }
   ]
 }
